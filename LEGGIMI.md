@@ -13,6 +13,7 @@ installato niente.
 |---|---|---|
 | `index.html` | `/` | l'informativa sulla privacy, italiano e inglese |
 | `elimina-account.html` | `/elimina-account.html` | come cancellare il proprio account |
+| `invito.html` | `/invito.html#ACD479` | l'invito a un accampamento: il codice grande, «Apri in TinTitans», Google Play (dal 26 novembre 2026, R01 del documento 50 del gioco). **Non va nel Play Console**: la manda il tasto Condividi del gioco |
 
 Tutti e due gli indirizzi sono **incollati nel Play Console** — il primo in
 «Norme sulla privacy», il secondo in «Sicurezza dei dati». Cambiare i nomi dei

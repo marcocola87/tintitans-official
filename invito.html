@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TinTitans — Invito a un accampamento</title>
+<!--
+  L'INVITO A UN ACCAMPAMENTO, DAL 26 NOVEMBRE 2026 (R01 e D12 del documento 50 del gioco).
+
+  Il tasto Condividi dentro un accampamento manda
+  https://marcocola87.github.io/tintitans-official/invito.html#ACD479. Questa pagina legge
+  il codice dopo il cancelletto (che non arriva mai al server: GitHub Pages non lo vede),
+  lo scrive grande, e apre il gioco con un link intent:// verso
+  tintitans://accampamento/ACD479. Senza il gioco, Android va alla scheda di Google Play
+  (S.browser_fallback_url). Il gioco riceve il link dall'intent-filter del manifesto, e fa
+  come «Entra con un codice».
+
+  Il tentativo da solo, al caricamento, e' un di piu': certi browser dentro le app (e
+  Chrome quando la pagina si apre senza un tocco) non seguono un intent:// che non viene
+  da un dito. Il tasto grande e' la strada vera.
+
+  Niente script esterni, niente cookie, niente misure: la pagina non manda niente a
+  nessuno.
+-->
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6; max-width: 32rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+    color: #1c1f23; background: #fff; text-align: center;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6e8ea; background: #15181b; } }
+  h1 { font-size: 1.6rem; margin-bottom: .4rem; }
+  .etichetta { opacity: .7; margin: 2rem 0 .2rem; letter-spacing: .04em; text-transform: uppercase; font-size: .85rem; }
+  .codice {
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    font-size: 3rem; font-weight: 700; letter-spacing: .12em;
+    border: 3px solid rgba(240,140,40,.9); border-radius: 6px;
+    display: inline-block; padding: .3rem 1.2rem; margin: .2rem 0 1.6rem;
+  }
+  .tasto {
+    display: block; padding: 1rem 1.2rem; border-radius: 8px; font-size: 1.15rem;
+    font-weight: 600; text-decoration: none; background: #f08c28; color: #15181b;
+    margin: 0 auto 1rem; max-width: 22rem;
+  }
+  .secondario { display: inline-block; margin-top: .6rem; }
+  .nota { opacity: .75; font-size: .92rem; margin-top: 2rem; }
+  .male { border-left: 3px solid rgba(220,80,60,.8); padding-left: 1rem; text-align: left; }
+  a { color: inherit; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<h1 id="titolo">Un invito su TinTitans</h1>
+<p id="spiega">Un amico ti invita nel suo accampamento.</p>
+
+<div id="con-codice" hidden>
+  <p class="etichetta" id="etichetta">Codice accampamento</p>
+  <div class="codice" id="codice">ACD 479</div>
+  <a class="tasto" id="apri" href="#" hidden>Apri in TinTitans</a>
+  <p id="non-android" hidden>Apri questo link dal telefono Android su cui c'è TinTitans,
+    oppure scrivi il codice nel gioco: Gioca › Duello › Accampamenti › Entra con un codice.</p>
+</div>
+
+<p id="senza-codice" class="male" hidden>Questo link non ha un codice di accampamento
+  valido. Chiedi a chi te l'ha mandato di condividerlo di nuovo dal gioco.</p>
+
+<p><a class="secondario" id="play"
+  href="https://play.google.com/store/apps/details?id=it.marcocola.tintitans">Scarica TinTitans da Google Play</a></p>
+
+<p class="nota" id="test">TinTitans è in test chiuso: la scheda di Google Play si apre solo a chi è fra i tester.</p>
+
+<script>
+(function () {
+  "use strict";
+  // L'alfabeto dei codici: quello di rete/codice_di_sfida.gd, senza sosia.
+  var ALFABETO = "ACDEFHJKMNPRTUVWXY3479";
+  var PACCHETTO = "it.marcocola.tintitans";
+  var PLAY = "https://play.google.com/store/apps/details?id=" + PACCHETTO;
+
+  var TESTI = {
+    it: {
+      titolo: "Un invito su TinTitans",
+      spiega: "Un amico ti invita nel suo accampamento.",
+      etichetta: "Codice accampamento",
+      apri: "Apri in TinTitans",
+      nonAndroid: "Apri questo link dal telefono Android su cui c'è TinTitans, oppure scrivi il codice nel gioco: Gioca › Duello › Accampamenti › Entra con un codice.",
+      senzaCodice: "Questo link non ha un codice di accampamento valido. Chiedi a chi te l'ha mandato di condividerlo di nuovo dal gioco.",
+      play: "Scarica TinTitans da Google Play",
+      test: "TinTitans è in test chiuso: la scheda di Google Play si apre solo a chi è fra i tester.",
+      pagina: "TinTitans — Invito a un accampamento"
+    },
+    en: {
+      titolo: "An invitation to TinTitans",
+      spiega: "A friend is inviting you to their camp.",
+      etichetta: "Camp code",
+      apri: "Open in TinTitans",
+      nonAndroid: "Open this link on the Android phone where TinTitans is installed, or type the code in the game: Play › Duel › Camps › Join with a code.",
+      senzaCodice: "This link does not carry a valid camp code. Ask whoever sent it to share it again from the game.",
+      play: "Get TinTitans on Google Play",
+      test: "TinTitans is in closed testing: the Google Play page only opens for testers.",
+      pagina: "TinTitans — Camp invitation"
+    }
+  };
+
+  var lingua = (navigator.language || "it").toLowerCase().indexOf("it") === 0 ? "it" : "en";
+  var t = TESTI[lingua];
+  document.documentElement.lang = lingua;
+  document.title = t.pagina;
+  function scrivi(id, testo) { document.getElementById(id).textContent = testo; }
+  scrivi("titolo", t.titolo);
+  scrivi("spiega", t.spiega);
+  scrivi("etichetta", t.etichetta);
+  scrivi("apri", t.apri);
+  scrivi("non-android", t.nonAndroid);
+  scrivi("senza-codice", t.senzaCodice);
+  scrivi("play", t.play);
+  scrivi("test", t.test);
+
+  // Il codice: dopo il cancelletto, maiuscolo, senza spazi; sei segni dell'alfabeto.
+  var grezzo = "";
+  try { grezzo = decodeURIComponent(location.hash.replace(/^#/, "")); } catch (e) { grezzo = ""; }
+  var codice = grezzo.toUpperCase().replace(/\s+/g, "");
+  var valido = codice.length === 6;
+  for (var i = 0; valido && i < codice.length; i++) {
+    if (ALFABETO.indexOf(codice.charAt(i)) < 0) { valido = false; }
+  }
+  if (!valido) {
+    document.getElementById("senza-codice").hidden = false;
+    return;
+  }
+  document.getElementById("con-codice").hidden = false;
+  scrivi("codice", codice.substr(0, 3) + " " + codice.substr(3));
+
+  var android = /android/i.test(navigator.userAgent || "");
+  if (!android) {
+    document.getElementById("non-android").hidden = false;
+    return;
+  }
+  var base = "intent://accampamento/" + codice +
+      "#Intent;scheme=tintitans;package=" + PACCHETTO;
+  var apri = document.getElementById("apri");
+  apri.href = base + ";S.browser_fallback_url=" + encodeURIComponent(PLAY) + ";end";
+  apri.hidden = false;
+  // Un tentativo da solo, una volta, SENZA il ripiego su Google Play: senza il gioco non
+  // succede niente e si resta qui, a leggere il codice e la riga del test chiuso. Il
+  // ripiego ce l'ha il tasto, che e' un tocco voluto.
+  setTimeout(function () { window.location.href = base + ";end"; }, 300);
+})();
+</script>
+</body>
+</html>
