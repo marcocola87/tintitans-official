@@ -32,7 +32,7 @@
 <body>
 
 <h1>TinTitans — Informativa sulla privacy</h1>
-<p class="data">In vigore dal 26 novembre 2026 · <a href="#english">English version below</a></p>
+<p class="data">In vigore dal 9 dicembre 2026 ·<a href="#english">English version below</a></p>
 
 <p>TinTitans è un gioco di carri armati per Android. Questa pagina spiega quali
 dati raccoglie, perché, chi li vede, dove finiscono e come farli cancellare.</p>
@@ -42,7 +42,8 @@ usa strumenti di analisi del comportamento, non traccia niente e non vende nulla
 a nessuno. Chi gioca <strong>senza account non manda niente</strong>: il gioco
 non si collega nemmeno al server, e tutto resta sul telefono. Chi entra con un
 account manda anche una copia delle partite che gioca, come materiale di studio
-per migliorare il gioco, e può spegnerla.</p>
+per migliorare il gioco, e può spegnerla. Le notifiche delle sfide sono facoltative:
+senza il tuo permesso il telefono non scrive niente per riceverle.</p>
 
 <h2>Chi tratta i dati</h2>
 <p>Il titolare del trattamento è <strong>Marco Cola</strong>, sviluppatore
@@ -114,6 +115,11 @@ sua classifica e la bacheca si aprono soltanto da collegati.</p>
     <td>Finché l'app è aperta con un account, in tutti i tuoi accampamenti (fino a dieci), anche mentre giochi altro; si rinfresca ogni venti secondi</td>
   </tr>
   <tr>
+    <td><strong>L'elenco dei membri di un accampamento</strong><br>il tuo nickname, l'avatar, il grado e l'ora dell'ultima volta che ti si è visto</td>
+    <td>Mostrare il tuo carro «Non in linea» e farti sfidare anche quando l'app è chiusa. <strong>La vede chiunque abbia il codice di quell'accampamento</strong>. Non dice lo stato né la piazzola</td>
+    <td>Quando entri in un accampamento, e poi una volta per ogni apertura dell'app. <strong>Resta finché sei membro, anche con l'app chiusa e dopo il log-out</strong>; la tolgono «Lascia», il bando, la chiusura dell'accampamento e «Cancella dati utente»</td>
+  </tr>
+  <tr>
     <td><strong>Le sfide a distanza ricevute</strong><br>nickname, avatar e grado di chi ti sfida, il codice dell'accampamento, l'ora</td>
     <td>L'elenco delle sfide che ti hanno mandato. Stanno nella <strong>tua posta</strong>, che <strong>leggi solo tu</strong>: chi te le manda non le può rileggere</td>
     <td>Quando qualcuno ti sfida da uno dei tuoi accampamenti mentre non sei lì</td>
@@ -137,6 +143,26 @@ sua classifica e la bacheca si aprono soltanto da collegati.</p>
     <td><strong>Il bando</strong><br>il nickname di chi il padrone ha bandito</td>
     <td>Non farlo rientrare. Lo legge chiunque abbia il codice</td>
     <td>Quando il padrone bandisce qualcuno</td>
+  </tr>
+  <tr>
+    <td><strong>«Sfida un amico»: il tuo nickname nella stanza del codice</strong></td>
+    <td>Far sapere all'amico che apre il tuo link, o che scrive il codice, chi lo sta invitando, prima che entri. <strong>Lo legge chi ha il codice</strong>. La stanza si toglie quando annulli, esci dalla pagina o comincia il duello</td>
+    <td>Quando tocchi «Crea un codice»</td>
+  </tr>
+  <tr>
+    <td><strong>«Sfida un amico»: l'ultimo codice creato e l'ora</strong></td>
+    <td>Il limite di <strong>un codice nuovo ogni cinque minuti</strong>, contro chi creasse codici a raffica. <strong>Lo leggi solo tu</strong>; ogni codice nuovo prende il posto del vecchio</td>
+    <td>Quando tocchi «Crea un codice»</td>
+  </tr>
+  <tr>
+    <td><strong>Il token delle notifiche</strong><br>la stringa con cui Google porta una notifica a questo telefono, e la lingua del gioco</td>
+    <td>Avvisarti con una notifica, anche con l'app chiusa, quando qualcuno ti manda una sfida a distanza. <strong>Lo leggi solo tu</strong>, e lo legge la funzione del server che manda la notifica. Non è un identificativo pubblicitario e non serve a nient'altro. Si cancella col «Log-out», con «Cancella dati utente», e da solo quando Google dice che non vale più</td>
+    <td><strong>Solo se permetti le notifiche</strong>: il gioco lo chiede la prima volta che apri Gioca › PvP, e senza permesso il token non nasce. Si riscrive a ogni avvio dell'app</td>
+  </tr>
+  <tr>
+    <td><strong>Dentro la notifica</strong><br>il nickname di chi ti sfida</td>
+    <td>Dirti chi ti ha sfidato: <em>«BRUNO ti ha sfidato: hai 15 minuti per accettare.»</em>. La funzione lo prende dalla sfida nella tua posta, e Google porta la notifica al tuo telefono. Sul server non si scrive niente di nuovo</td>
+    <td>Quando arriva una sfida a distanza e l'app non è aperta davanti a te</td>
   </tr>
 </table>
 
@@ -181,27 +207,49 @@ niente.</p>
 account, il tuo carro c'è in tutti i tuoi accampamenti, e chi ha il codice vede
 che cosa stai facendo a grandi linee: <em>qui</em>, <em>nel menu</em>, <em>in
 partita</em> o <em>in duello</em>. Non vede quale missione, né dove sei. Chi
-non vuole farsi vedere in un accampamento lo lascia (Gioca › Duello ›
+non vuole farsi vedere in un accampamento lo lascia (Gioca › PvP ›
 Accampamenti › Lascia), e la sua riga lì si cancella subito.</p>
+<p><strong>E vede anche chi ha l'app chiusa.</strong> Ogni accampamento tiene
+l'elenco dei suoi membri, col nickname, l'avatar e il grado. Con quella riga il tuo
+carro resta sul campo, fermo e con la scritta «Non in linea», e ti si può mandare una
+sfida a distanza. <strong>La riga resta finché sei membro</strong>: con l'app chiusa
+per giorni, e anche dopo il log-out, perché uscire dall'account non è lasciare
+l'accampamento. La tolgono soltanto «Lascia», il bando del padrone, la chiusura
+dell'accampamento e «Cancella dati utente». Lo stato (nel menu, in partita, in duello)
+invece no: si vede solo finché l'app è aperta.</p>
 <p><strong>Le sfide a distanza stanno in una posta personale</strong>, che legge
 solo chi la possiede: le sfide ricevute, le proprie sfide mandate, e
 l'accettazione di chi ha detto sì. Non c'è nessun testo libero: le risposte sono
 parole fisse.</p>
+<p><strong>In «Sfida un amico» chi ha il codice vede il tuo nickname</strong> prima di
+entrare: il link che mandi lo porta scritto, e la stanza del codice pure. Il link lo
+mandi tu, con l'app che scegli: il gioco apre solo la finestra di condivisione di Android
+e non manda niente da sé.</p>
+<p><strong>Le notifiche sono facoltative.</strong> Se le permetti, quando qualcuno ti
+manda una sfida a distanza una funzione sul server di Google legge il token del tuo
+telefono e il nickname dello sfidante, e Google ti porta la notifica. Il permesso si
+toglie quando vuoi dalle impostazioni di Android. La tua risposta alla domanda del gioco
+(«Più tardi» o «Va bene») resta solo sul telefono.</p>
 <p><strong>L'identificativo dell'account</strong> non si mostra in nessuna
 schermata, ma in due posti viaggia come chiave tecnica: nella tua riga di
-presenza in un accampamento, che legge chi ha il codice, e nella sfida che mandi,
-nella posta di chi sfidi. È una stringa casuale, senza nome né email.</p>
+presenza e in quella dei membri di un accampamento, che legge chi ha il codice, e nella sfida che mandi,
+nella posta di chi sfidi. Lo porta anche il tuo posto nella stanza di un duello, che
+legge chi ha il codice della stanza. È una stringa casuale, senza nome né email.</p>
 
 <h2>Che cosa <em>non</em> si raccoglie</h2>
 <ul>
   <li><strong>Nessuna pubblicità</strong> e nessuna rete pubblicitaria</li>
   <li><strong>Nessuno strumento di analisi</strong> del comportamento — niente Analytics, niente Crashlytics</li>
-  <li><strong>Nessun identificativo pubblicitario</strong> del dispositivo</li>
+  <li><strong>Nessun identificativo pubblicitario</strong> del dispositivo. L'unico identificativo del telefono è il token delle notifiche, solo se le permetti, e serve solo a portarti le notifiche delle sfide</li>
   <li><strong>Nessun dato di posizione</strong> — nemmeno negli accampamenti, dove la piazzola è solo un numero — nessuna rubrica, nessuna foto, nessun microfono</li>
   <li><strong>Nessun dato venduto o ceduto</strong> a terzi, per nessuno scopo, e nessun uso per profilare qualcuno</li>
 </ul>
-<p>L'unico permesso che il gioco chiede ad Android, oltre a quello di rete, è
-<strong>la vibrazione</strong>.</p>
+<p>I permessi che il gioco chiede ad Android, oltre a quello di rete, sono
+<strong>la vibrazione</strong> e <strong>le notifiche</strong> (da Android 13 te lo
+chiede Android, e puoi dire di no). La libreria di Google che porta le notifiche ne
+aggiunge tre, che non si chiedono all'utente: ricevere i messaggi di Firebase Cloud
+Messaging, sapere se la rete c'è, e tenere sveglio il telefono il tempo di mostrare una
+notifica. Nessuno di questi permessi legge dati personali.</p>
 
 <h2>Dove finiscono i dati</h2>
 <p>I dati sono conservati su <strong>Google Firebase</strong> (Firestore, Cloud
@@ -209,8 +257,12 @@ Storage e Realtime Database), che agisce come responsabile del trattamento: li
 conserva per noi e non li usa per sé. Tutto passa in HTTPS. I server sono in
 <strong>Unione Europea</strong>: Firestore nella regione <code>eur3</code>, i
 file dei replay in <code>eur4</code>, e i comandi del duello fra persone, mentre
-si gioca, gli accampamenti e la posta delle sfide in Realtime Database nella
-regione <code>europe-west1</code> (Belgio).</p>
+si gioca, gli accampamenti, la posta delle sfide, il codice creato di «Sfida un amico»
+e il token delle notifiche in Realtime Database nella regione
+<code>europe-west1</code> (Belgio). Nella stessa regione gira la <strong>funzione del
+server</strong> (Cloud Functions for Firebase) che manda le notifiche delle sfide; le
+porta al telefono <strong>Firebase Cloud Messaging</strong>, un servizio di Google che lo
+fa per noi e non usa le notifiche per sé.</p>
 <p>L'autenticazione è gestita da <strong>Firebase Authentication</strong>. Se usi
 «Entra con Google», l'accesso avviene tramite Google, secondo la
 <a href="https://policies.google.com/privacy">informativa privacy di Google</a>.</p>
@@ -242,11 +294,28 @@ Se chiudi l'app o la mandi in sottofondo, dopo un minuto nessuno la vede più e
 dopo due minuti la cancella il primo che passa di lì; se non passa più nessuno,
 resta sul server, nascosta, finché il padrone non chiude l'accampamento o finché
 non la si toglie su tua richiesta.</p>
+<p><strong>La tua riga fra i membri</strong> di un accampamento, col nickname,
+l'avatar e il grado, dura invece <strong>quanto resti membro</strong>, anche con l'app
+chiusa e dopo il «Log-out»: la tolgono «Lascia», il bando, la chiusura
+dell'accampamento e «Cancella dati utente». Se non apri più il gioco, resta finché il
+padrone non ti bandisce o non chiude l'accampamento, o finché non la si toglie su tua
+richiesta.</p>
 <p><strong>Le sfide a distanza</strong> valgono quindici minuti: poi le cancella
 chi le ha nella sua posta, appena le vede. Un rifiuto o un duello partito le
 puliscono subito. Se nessuno dei due riapre più il gioco, restano al più poche
 righe scadute (una sfida ricevuta per persona, tre mandate, un'accettazione),
 finché uno dei due torna, o finché non le si toglie su richiesta.</p>
+<p><strong>Il token delle notifiche</strong> dura quanto il permesso e l'account: si
+cancella col «Log-out», con «Cancella dati utente», e da solo quando Google dice che
+non vale più. Se togli solo il permesso dalle impostazioni di Android, il token resta
+finché non fai il log-out o finché Google non lo dà per scaduto, ma nessuna notifica si
+vede.</p>
+<p><strong>In «Sfida un amico»</strong> resta un solo codice creato per persona: ogni
+codice nuovo prende il posto del vecchio, e «Cancella dati utente» lo cancella. La stanza
+di un codice si toglie quando annulli, esci dalla pagina o comincia il duello; se l'app
+si chiude mentre aspetti un amico, la stanza resta sul server col tuo nickname finché lo
+stesso codice non viene ripreso, o finché «Cancella dati utente» non toglie quella
+dell'ultimo codice. Le altre si tolgono su richiesta.</p>
 
 <h2>I tuoi diritti, e come cancellare tutto</h2>
 <p>Puoi chiedere accesso, correzione, cancellazione, limitazione, opposizione e
@@ -266,8 +335,10 @@ la skin, le corse in classifica, i trofei, i replay, i cuori messi, le copie
 delle partite raccolte per studio e <strong>le tue copie dei duelli fra
 persone</strong>. Se hai un accampamento, <strong>si chiude</strong>: escono
 tutti, e se ne vanno la sua graduatoria e i suoi bandi. Si cancellano anche la
-tua presenza in tutti i tuoi accampamenti, la tua <strong>posta</strong> delle
-sfide intera e le sfide che avevi mandato agli altri.</p>
+tua presenza e la tua riga fra i membri in tutti i tuoi accampamenti, la tua <strong>posta</strong> delle
+sfide intera e le sfide che avevi mandato agli altri, il <strong>token delle
+notifiche</strong>, e in «Sfida un amico» l'ultimo codice creato e il tuo posto nella sua
+stanza, col nickname.</p>
 
 <h3>Che cosa resta, e perché</h3>
 <ul>
@@ -283,9 +354,20 @@ sfide intera e le sfide che avevi mandato agli altri.</p>
   <li><strong>La tua presenza in un accampamento</strong> che il telefono non
   rinfrescava più, finché qualcuno passa di lì (vedi «Base giuridica e
   conservazione»).</li>
+  <li><strong>Con il tasto «Cancella dati utente», la tua riga fra i membri degli
+  accampamenti che il telefono non ricorda</strong>: il tasto la toglie da ogni
+  accampamento dell'elenco sul telefono (al più venti), ma il server non sa in quali
+  altri sei entrato, per esempio da un altro telefono o prima di reinstallare il gioco.
+  Per quelli rientra col codice e tocca «Lascia», oppure scrivi all'indirizzo qui sopra
+  e la togliamo noi.</li>
   <li><strong>Le sfide che altri ti avevano mandato</strong>, col tuo nickname,
   nella loro posta: il tuo telefono non le può cancellare, scadono in quindici
   minuti, e il telefono di chi le ha mandate le toglie appena le vede.</li>
+  <li><strong>Le notifiche già arrivate</strong> sul telefono di chi avevi sfidato, col
+  tuo nickname: stanno sul suo telefono, finché non le tocca o le toglie.</li>
+  <li><strong>La stanza di un codice di «Sfida un amico» più vecchio dell'ultimo</strong>,
+  col tuo nickname, se l'app si era chiusa mentre aspettavi: resta finché lo stesso
+  codice non viene ripreso.</li>
 </ul>
 <p>Se vuoi che spariscano anche queste righe, scrivi allo stesso indirizzo e si
 tolgono a mano.</p>
@@ -330,10 +412,14 @@ nella pagina <strong>Il tuo account</strong>.</p>
   <strong>Le partite salvate restano dove sono</strong> — campagna, livelli
   sbloccati, primati, corse a metà — e <strong>sul server non cambia
   niente</strong>: nickname, trofei e corse in classifica restano, e rientrando
-  li ritrovi tutti. Il log-out toglie però la tua presenza dai tuoi accampamenti
-  e ritira le sfide che avevi mandato.</li>
+  li ritrovi tutti. Il log-out toglie però la tua presenza dai tuoi accampamenti,
+  ritira le sfide che avevi mandato, e cancella il token delle notifiche: dopo, a quel
+  telefono non arriva più nessuna notifica. <strong>Non ti toglie dagli
+  accampamenti</strong>: la tua riga fra i membri resta, col nickname, l'avatar e il
+  grado, e chi ha il codice ti vede ancora «Non in linea».</li>
   <li><strong>Cancella dati utente</strong> è il contrario, e non si torna
-  indietro. Prima toglie la tua presenza e la tua posta delle sfide, e chiude il
+  indietro. Prima toglie la tua presenza, la tua riga fra i membri degli accampamenti
+  dell'elenco sul telefono e la tua posta delle sfide, e chiude il
   tuo accampamento, se ne hai uno; poi svuota i dati
   online — file dei replay e copie di studio compresi, <strong>liberando anche
   il nickname</strong> — poi scollega l'account, e infine cancella <strong>anche
@@ -341,7 +427,7 @@ nella pagina <strong>Il tuo account</strong>.</p>
   sbloccati, primati delle tre modalità, corse a metà, le partite registrate,
   l'elenco degli accampamenti in cui sei entrato e le righe dei duelli non
   ancora mandate. Restano solo le impostazioni dell'apparecchio: volume, lingua,
-  modalità di mira, taratura.</li>
+  modalità di mira, taratura, e la risposta alla domanda delle notifiche.</li>
 </ul>
 
 <h2>Minori</h2>
@@ -360,7 +446,7 @@ con una data di entrata in vigore aggiornata.</p>
 <hr>
 
 <h1 id="english">TinTitans — Privacy Policy</h1>
-<p class="data">Effective 26 November 2026</p>
+<p class="data">Effective 9 December 2026</p>
 
 <p>TinTitans is a tank game for Android. This page explains what data it
 collects, why, who sees it, where it goes, and how to have it deleted.</p>
@@ -370,7 +456,8 @@ analytics, no tracking, and sells nothing to anyone. If you play
 <strong>without an account, nothing leaves your phone</strong>: the game does not
 even connect to the server. If you sign in,
 the game also sends a copy of the matches you play, as study material to
-improve the game, and you can turn that off.</p>
+improve the game, and you can turn that off. Challenge notifications are optional:
+without your permission the phone stores nothing to receive them.</p>
 
 <h2>Who handles your data</h2>
 <p>The data controller is <strong>Marco Cola</strong>, independent developer,
@@ -442,6 +529,11 @@ notice board only open while signed in.</p>
     <td>While the app is open with an account, in all your camps (up to ten), even while you play something else; refreshed every twenty seconds</td>
   </tr>
   <tr>
+    <td><strong>A camp's member list</strong><br>your nickname, avatar, rank and when you were last seen</td>
+    <td>Showing your tank as “Offline” and letting others challenge you even when the app is closed. <strong>Anyone with that camp's code sees it</strong>. It does not include your status or pitch</td>
+    <td>When you enter a camp, and then once each time you open the app. <strong>It stays as long as you are a member, even with the app closed and after logging out</strong>; “Leave”, a ban, the camp being closed and “Delete user data” remove it</td>
+  </tr>
+  <tr>
     <td><strong>Remote challenges received</strong><br>the challenger's nickname, avatar and rank, the camp code, the time</td>
     <td>The list of challenges sent to you. They sit in <strong>your mailbox</strong>, which <strong>only you read</strong>: whoever sends them cannot read them back</td>
     <td>When someone challenges you from one of your camps while you are not there</td>
@@ -465,6 +557,26 @@ notice board only open while signed in.</p>
     <td><strong>Bans</strong><br>the nickname of anyone the camp's owner has banned</td>
     <td>Keeping them out. Anyone with the code can read it</td>
     <td>When the owner bans someone</td>
+  </tr>
+  <tr>
+    <td><strong>“Challenge a friend”: your nickname in the code's room</strong></td>
+    <td>Letting the friend who opens your link, or types the code, know who is inviting them before they join. <strong>Anyone with the code reads it</strong>. The room is removed when you cancel, leave the page or the duel starts</td>
+    <td>When you tap “Create a code”</td>
+  </tr>
+  <tr>
+    <td><strong>“Challenge a friend”: the last code created and the time</strong></td>
+    <td>The limit of <strong>one new code every five minutes</strong>, against anyone creating codes in bulk. <strong>Only you read it</strong>; each new code replaces the old one</td>
+    <td>When you tap “Create a code”</td>
+  </tr>
+  <tr>
+    <td><strong>The notification token</strong><br>the string Google uses to deliver a notification to this phone, and the game's language</td>
+    <td>Notifying you, even with the app closed, when someone sends you a remote challenge. <strong>Only you read it</strong>, and so does the server function that sends the notification. It is not an advertising identifier and serves no other purpose. It is deleted by “Log out”, by “Delete user data”, and on its own when Google says it is no longer valid</td>
+    <td><strong>Only if you allow notifications</strong>: the game asks the first time you open Play › PvP, and without permission no token is created. It is rewritten each time the app starts</td>
+  </tr>
+  <tr>
+    <td><strong>Inside the notification</strong><br>the nickname of whoever challenges you</td>
+    <td>Telling you who challenged you: <em>“BRUNO challenged you: you have 15 minutes to accept.”</em>. The function takes it from the challenge in your mailbox, and Google delivers the notification to your phone. Nothing new is written on the server</td>
+    <td>When a remote challenge arrives and the app is not open in front of you</td>
   </tr>
 </table>
 
@@ -506,15 +618,33 @@ computed. Codes cannot be listed: without one, you see nothing.</p>
 account, your tank is in all your camps, and anyone with the code sees roughly
 what you are doing: <em>here</em>, <em>in the menu</em>, <em>in a match</em> or
 <em>in a duel</em>. They do not see which mission, nor where you are. If you do
-not want to be seen in a camp, leave it (Play › Duel › Camps › Leave), and your
+not want to be seen in a camp, leave it (Play › PvP › Camps › Leave), and your
 row there is deleted at once.</p>
+<p><strong>They also see members whose app is closed.</strong> Each camp keeps a list
+of its members, with nickname, avatar and rank. With that row your tank stays on the
+field, still and marked “Offline”, and others can send you a remote challenge.
+<strong>The row stays as long as you are a member</strong>: with the app closed for
+days, and even after logging out, because leaving your account is not leaving the
+camp. Only “Leave”, a ban by the owner, the camp being closed and “Delete user data”
+remove it. Your status (in the menu, in a match, in a duel) does not stay: it shows
+only while the app is open.</p>
 <p><strong>Remote challenges sit in a personal mailbox</strong>, read only by its
 owner: the challenges received, your own challenges sent, and the acceptance of
 whoever said yes. There is no free text: the answers are fixed words.</p>
+<p><strong>In “Challenge a friend” anyone with the code sees your nickname</strong>
+before joining: the link you send carries it, and so does the code's room. You send the
+link yourself, with the app you choose: the game only opens Android's share window and
+sends nothing on its own.</p>
+<p><strong>Notifications are optional.</strong> If you allow them, when someone sends you
+a remote challenge a function on Google's server reads your phone's token and the
+challenger's nickname, and Google delivers the notification. You can withdraw the
+permission at any time in Android's settings. Your answer to the game's question
+(“Later” or “OK”) stays on the phone only.</p>
 <p><strong>Your account identifier</strong> appears on no screen, but in two places
-it travels as a technical key: in your presence row in a camp, read by anyone
+it travels as a technical key: in your presence and member rows in a camp, read by anyone
 with the code, and in the challenge you send, in the mailbox of the person you
-challenge. It is a random string, with no name or email in it.</p>
+challenge. Your seat in a duel's room carries it too, read by anyone with the room's
+code. It is a random string, with no name or email in it.</p>
 
 <h2>Nickname rules</h2>
 <p>Your nickname is the only thing you write that others read: it is therefore
@@ -544,29 +674,38 @@ live on the <strong>Your account</strong> page.</p>
   games stay where they are</strong> — campaign, unlocked levels, best runs,
   anything in progress — and <strong>nothing changes on the server</strong>:
   nickname, trophies and leaderboard runs stay, and logging back in gets them
-  all back. Logging out does remove your presence from your camps and withdraws
-  the challenges you had sent.</li>
+  all back. Logging out does remove your presence from your camps, withdraws the
+  challenges you had sent, and deletes the notification token: after that, no
+  notification reaches that phone. <strong>It does not take you out of your
+  camps</strong>: your member row stays, with nickname, avatar and rank, and anyone
+  with the code still sees you as “Offline”.</li>
   <li><strong>Delete user data</strong> is the opposite, and it cannot be undone.
-  It first removes your presence and your challenge mailbox, and closes your camp,
+  It first removes your presence, your member row in the camps listed on the phone
+  and your challenge mailbox, and closes your camp,
   if you have one; then it empties your online data —
   replay files and study copies included, <strong>freeing the nickname
   too</strong> — then disconnects the account, and finally deletes <strong>the
   games and personal data saved on the phone as well</strong>: campaign, unlocked
   levels, best runs in all three modes, runs in progress, recorded matches, the
   list of camps you have entered and any duel rows not yet sent. Only the device
-  settings remain: volume, language, aiming mode, calibration.</li>
+  settings remain: volume, language, aiming mode, calibration, and your answer to the
+  notifications question.</li>
 </ul>
 
 <h2>What is <em>not</em> collected</h2>
 <ul>
   <li><strong>No advertising</strong> and no ad networks</li>
   <li><strong>No behavioural analytics</strong> — no Analytics, no Crashlytics</li>
-  <li><strong>No advertising identifier</strong></li>
+  <li><strong>No advertising identifier</strong>. The only identifier of the phone is the notification token, only if you allow notifications, and it is only used to deliver challenge notifications</li>
   <li><strong>No location</strong> — not even in camps, where the pitch is just a number — <strong>no contacts, photos or microphone</strong></li>
   <li><strong>No data sold or shared</strong> with third parties, for any purpose, and no profiling of anyone</li>
 </ul>
-<p>Besides network access, the only Android permission the game requests is
-<strong>vibration</strong>.</p>
+<p>Besides network access, the Android permissions the game requests are
+<strong>vibration</strong> and <strong>notifications</strong> (from Android 13
+Android asks you, and you can say no). Google's library that delivers notifications
+adds three that are not asked of the user: receiving Firebase Cloud Messaging
+messages, knowing whether the network is available, and keeping the phone awake long
+enough to show a notification. None of these permissions reads personal data.</p>
 
 <h2>Where the data is stored</h2>
 <p>Data is stored on <strong>Google Firebase</strong> (Firestore, Cloud Storage
@@ -574,8 +713,12 @@ and Realtime Database), acting as data processor: it keeps the data for us and
 does not use it for itself. Everything travels over HTTPS. Servers are in the
 <strong>European Union</strong>: Firestore in region <code>eur3</code>, replay
 files in <code>eur4</code>, and player-versus-player duel commands, while you
-play, the camps and the challenge mailboxes in Realtime Database in region
-<code>europe-west1</code> (Belgium).</p>
+play, the camps, the challenge mailboxes, the last code created in “Challenge a
+friend” and the notification token in Realtime Database in region
+<code>europe-west1</code> (Belgium). The <strong>server function</strong> (Cloud
+Functions for Firebase) that sends challenge notifications runs in the same region;
+<strong>Firebase Cloud Messaging</strong>, a Google service, delivers them to the
+phone on our behalf and does not use them for itself.</p>
 <p>Authentication is handled by <strong>Firebase Authentication</strong>. If you
 use “Sign in with Google”, sign-in happens through Google under
 <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
@@ -606,12 +749,28 @@ background, after one minute nobody sees it, and after two minutes the next
 person who comes by deletes it; if nobody comes by, it stays on the server,
 hidden, until the owner closes the camp or until it is removed at your
 request.</p>
+<p><strong>Your row in a camp's member list</strong>, with nickname, avatar and rank,
+lasts instead <strong>as long as you are a member</strong>, even with the app closed
+and after “Log out”: “Leave”, a ban, the camp being closed and “Delete user data”
+remove it. If you stop opening the game, it stays until the owner bans you or closes
+the camp, or until it is removed at your request.</p>
 <p><strong>Remote challenges</strong> last fifteen minutes: then whoever holds
 them in their mailbox deletes them as soon as they see them. A refusal or a duel
 that starts clears them at once. If neither of the two ever opens the game
 again, at most a few expired rows remain (one received challenge per person,
 three sent, one acceptance), until one of them comes back, or until they are
 removed on request.</p>
+<p><strong>The notification token</strong> lasts as long as the permission and the
+account: it is deleted by “Log out”, by “Delete user data”, and on its own when Google
+says it is no longer valid. If you only withdraw the permission in Android's settings,
+the token stays until you log out or Google treats it as expired, but no notification
+is shown.</p>
+<p><strong>In “Challenge a friend”</strong> there is only one code created per person:
+each new code replaces the old one, and “Delete user data” deletes it. A code's room is
+removed when you cancel, leave the page or the duel starts; if the app closes while you
+wait for a friend, the room stays on the server with your nickname until the same code
+is taken again, or until “Delete user data” removes the one of your last code. The
+others are removed on request.</p>
 
 <h2>Your rights, and how to delete everything</h2>
 <p>You may request access, rectification, erasure, restriction, objection and
@@ -629,9 +788,10 @@ nickname. Deletion is carried out within 30 days.</p>
 leaderboard runs, trophies, replays, the likes you gave, the copies of matches
 collected for study and <strong>your copies of player-versus-player
 duels</strong>. If you own a camp, <strong>it is closed</strong>: everyone leaves,
-and its ranking and bans go with it. Your presence in all your camps, your whole
-challenge <strong>mailbox</strong> and the challenges you had sent to others are
-deleted too.</p>
+and its ranking and bans go with it. Your presence and member rows in all your camps, your whole
+challenge <strong>mailbox</strong>, the challenges you had sent to others, the
+<strong>notification token</strong>, and in “Challenge a friend” the last code created
+and your seat in its room, with your nickname, are deleted too.</p>
 
 <h3>What remains, and why</h3>
 <ul>
@@ -645,9 +805,21 @@ deleted too.</p>
   banned you, for as long as that camp exists.</li>
   <li><strong>Your presence in a camp</strong> the phone was no longer
   refreshing, until someone comes by (see “Legal basis and retention”).</li>
+  <li><strong>With the “Delete user data” button, your member row in camps the phone
+  does not remember</strong>: the button removes it from every camp in the list on the
+  phone (up to twenty), but the server does not know which other camps you entered,
+  for example from another phone or before reinstalling the game. For those, enter
+  again with the code and tap “Leave”, or write to the address above and we will
+  remove it.</li>
   <li><strong>Challenges others had sent you</strong>, with your nickname, in
   their mailbox: your phone cannot delete them, they expire in fifteen
   minutes, and the sender's phone removes them as soon as it sees them.</li>
+  <li><strong>Notifications already delivered</strong> to the phone of someone you had
+  challenged, with your nickname: they are on their phone until they tap or dismiss
+  them.</li>
+  <li><strong>The room of a “Challenge a friend” code older than your last one</strong>,
+  with your nickname, if the app had closed while you were waiting: it stays until the
+  same code is taken again.</li>
 </ul>
 <p>If you want these rows removed too, write to the same address and they will be
 removed by hand.</p>

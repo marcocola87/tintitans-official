@@ -22,6 +22,14 @@
 
   Niente script esterni, niente cookie, niente misure: la pagina non manda niente a
   nessuno.
+
+  L'INVITO A UNA SFIDA, DALL'8 DICEMBRE 2026 (R03 e D4 del documento 51 del gioco).
+
+  Il tasto Condividi in «Sfida un amico › Crea un codice» manda la stessa pagina col
+  frammento sfida/ davanti al codice, e dopo il nickname di chi sfida:
+  invito.html#sfida/ACD479/khalmark (il nome puo' mancare). La pagina scrive «Una sfida su
+  TinTitans», il codice grande e il tasto, e apre tintitans://sfida/ACD479/khalmark. I link
+  degli accampamenti (#ACD479) restano com'erano.
 -->
 <style>
   :root { color-scheme: light dark; }
@@ -61,7 +69,7 @@
   <div class="codice" id="codice">ACD 479</div>
   <a class="tasto" id="apri" href="#" hidden>Apri in TinTitans</a>
   <p id="non-android" hidden>Apri questo link dal telefono Android su cui c'è TinTitans,
-    oppure scrivi il codice nel gioco: Gioca › Duello › Accampamenti › Entra con un codice.</p>
+    oppure scrivi il codice nel gioco: Gioca › PvP › Accampamenti › Entra con un codice.</p>
 </div>
 
 <p id="senza-codice" class="male" hidden>Questo link non ha un codice di accampamento
@@ -86,7 +94,7 @@
       spiega: "Un amico ti invita nel suo accampamento.",
       etichetta: "Codice accampamento",
       apri: "Apri in TinTitans",
-      nonAndroid: "Apri questo link dal telefono Android su cui c'è TinTitans, oppure scrivi il codice nel gioco: Gioca › Duello › Accampamenti › Entra con un codice.",
+      nonAndroid: "Apri questo link dal telefono Android su cui c'è TinTitans, oppure scrivi il codice nel gioco: Gioca › PvP › Accampamenti › Entra con un codice.",
       senzaCodice: "Questo link non ha un codice di accampamento valido. Chiedi a chi te l'ha mandato di condividerlo di nuovo dal gioco.",
       play: "Scarica TinTitans da Google Play",
       test: "TinTitans è in test chiuso: la scheda di Google Play si apre solo a chi è fra i tester.",
@@ -97,7 +105,7 @@
       spiega: "A friend is inviting you to their camp.",
       etichetta: "Camp code",
       apri: "Open in TinTitans",
-      nonAndroid: "Open this link on the Android phone where TinTitans is installed, or type the code in the game: Play › Duel › Camps › Join with a code.",
+      nonAndroid: "Open this link on the Android phone where TinTitans is installed, or type the code in the game: Play › PvP › Camps › Join with a code.",
       senzaCodice: "This link does not carry a valid camp code. Ask whoever sent it to share it again from the game.",
       play: "Get TinTitans on Google Play",
       test: "TinTitans is in closed testing: the Google Play page only opens for testers.",
@@ -105,8 +113,49 @@
     }
   };
 
+  // **La sfida** (D4 del documento 51): le frasi che cambiano. Il nome di chi sfida, se il
+  // link lo porta, entra in «spiegaCol» al posto di %s (scritto come testo, mai come HTML).
+  var SFIDA = {
+    it: {
+      titolo: "Una sfida su TinTitans",
+      spiega: "Un amico ti sfida a un duello.",
+      spiegaCol: "%s ti sfida a un duello.",
+      etichetta: "Codice della sfida",
+      nonAndroid: "Apri questo link dal telefono Android su cui c'è TinTitans, oppure scrivi il codice nel gioco: Gioca › PvP › Sfida un amico › Ho un codice. Il codice vale dieci minuti.",
+      senzaCodice: "Questo link non ha un codice di sfida valido. Chiedi a chi te l'ha mandato di condividerlo di nuovo dal gioco.",
+      pagina: "TinTitans — Una sfida"
+    },
+    en: {
+      titolo: "A challenge on TinTitans",
+      spiega: "A friend is challenging you to a duel.",
+      spiegaCol: "%s is challenging you to a duel.",
+      etichetta: "Challenge code",
+      nonAndroid: "Open this link on the Android phone where TinTitans is installed, or type the code in the game: Play › PvP › Challenge a friend › I have a code. The code is valid for ten minutes.",
+      senzaCodice: "This link does not carry a valid challenge code. Ask whoever sent it to share it again from the game.",
+      pagina: "TinTitans — A challenge"
+    }
+  };
+  var NOME_VALIDO = /^[A-Za-z0-9 _.-]{1,24}$/;
+
+  // Il frammento: «ACD479» per un accampamento, «sfida/ACD479» o «sfida/ACD479/khalmark»
+  // per una sfida. Si stacca a pezzi PRIMA di decodificare, perché il nome può avere %20.
+  var frammento = location.hash.replace(/^#/, "");
+  var sfida = /^sfida\//i.test(frammento);
+  var pezzi = sfida ? frammento.substr(6).replace(/\/$/, "").split("/") : [frammento];
+  var nome = "";
+  if (sfida && pezzi.length === 2) {
+    try { nome = decodeURIComponent(pezzi[1]).trim(); } catch (e) { nome = ""; }
+    if (!NOME_VALIDO.test(nome)) { nome = ""; }
+  }
+  var troppi = pezzi.length > (sfida ? 2 : 1);
+
   var lingua = (navigator.language || "it").toLowerCase().indexOf("it") === 0 ? "it" : "en";
   var t = TESTI[lingua];
+  if (sfida) {
+    var s = SFIDA[lingua];
+    for (var k in s) { if (Object.prototype.hasOwnProperty.call(s, k)) { t[k] = s[k]; } }
+    if (nome) { t.spiega = t.spiegaCol.replace("%s", nome); }
+  }
   document.documentElement.lang = lingua;
   document.title = t.pagina;
   function scrivi(id, testo) { document.getElementById(id).textContent = testo; }
@@ -121,9 +170,9 @@
 
   // Il codice: dopo il cancelletto, maiuscolo, senza spazi; sei segni dell'alfabeto.
   var grezzo = "";
-  try { grezzo = decodeURIComponent(location.hash.replace(/^#/, "")); } catch (e) { grezzo = ""; }
+  try { grezzo = decodeURIComponent(pezzi[0]); } catch (e) { grezzo = ""; }
   var codice = grezzo.toUpperCase().replace(/\s+/g, "");
-  var valido = codice.length === 6;
+  var valido = codice.length === 6 && !troppi;
   for (var i = 0; valido && i < codice.length; i++) {
     if (ALFABETO.indexOf(codice.charAt(i)) < 0) { valido = false; }
   }
@@ -139,7 +188,11 @@
     document.getElementById("non-android").hidden = false;
     return;
   }
-  var base = "intent://accampamento/" + codice +
+  // Per una sfida l'host è «sfida», e il nome (se c'è) va dopo il codice, codificato.
+  var percorso = sfida
+      ? "sfida/" + codice + (nome ? "/" + encodeURIComponent(nome) : "")
+      : "accampamento/" + codice;
+  var base = "intent://" + percorso +
       "#Intent;scheme=tintitans;package=" + PACCHETTO;
   var apri = document.getElementById("apri");
   apri.href = base + ";S.browser_fallback_url=" + encodeURIComponent(PLAY) + ";end";
