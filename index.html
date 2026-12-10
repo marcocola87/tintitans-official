@@ -32,15 +32,18 @@
 <body>
 
 <h1>TinTitans — Informativa sulla privacy</h1>
-<p class="data">In vigore dal 9 dicembre 2026 ·<a href="#english">English version below</a></p>
+<p class="data">In vigore dal 10 dicembre 2026 ·<a href="#english">English version below</a></p>
 
 <p>TinTitans è un gioco di carri armati per Android. Questa pagina spiega quali
 dati raccoglie, perché, chi li vede, dove finiscono e come farli cancellare.</p>
 
 <p class="nota"><strong>In breve:</strong> il gioco non contiene pubblicità, non
-usa strumenti di analisi del comportamento, non traccia niente e non vende nulla
-a nessuno. Chi gioca <strong>senza account non manda niente</strong>: il gioco
-non si collega nemmeno al server, e tutto resta sul telefono. Chi entra con un
+traccia niente e non vende nulla a nessuno. Chi gioca <strong>senza account non manda
+niente ai nostri server</strong>: il gioco non si collega nemmeno a Firebase, e tutto
+resta sul telefono. L'unica cosa che può partire anche senza account sono le
+<strong>statistiche anonime</strong> per Google Analytics, e <strong>solo se dici di
+sì</strong> alla domanda del primo avvio: si cambia idea da Opzioni › Statistiche
+anonime. Chi entra con un
 account manda anche una copia delle partite che gioca, come materiale di studio
 per migliorare il gioco, e può spegnerla. Le notifiche delle sfide sono facoltative:
 senza il tuo permesso il telefono non scrive niente per riceverle.</p>
@@ -49,11 +52,13 @@ senza il tuo permesso il telefono non scrive niente per riceverle.</p>
 <p>Il titolare del trattamento è <strong>Marco Cola</strong>, sviluppatore
 indipendente, contattabile all'indirizzo <strong><a href="mailto:tintitans-privacy@marcocola.com">tintitans-privacy@marcocola.com</a></strong>.</p>
 
-<h2>Che cosa si raccoglie, e solo se entri con un account</h2>
+<h2>Che cosa si raccoglie con un account</h2>
 
 <p>La campagna, il tutorial e i livelli di prova si giocano interamente sul
-telefono, e <strong>finché non entri con Google non parte nessun dato</strong>.
-I dati elencati qui sotto partono solo da chi è entrato con un account, e
+telefono, e <strong>finché non entri con Google non parte nessun dato verso i nostri
+server</strong> (le statistiche anonime, solo col tuo sì, sono a parte: vedi «Le
+statistiche anonime» più sotto). I dati elencati qui sotto partono solo da chi è
+entrato con un account, e
 ognuno solo nel momento scritto nella colonna «Quando». La sopravvivenza, la
 sua classifica e la bacheca si aprono soltanto da collegati.</p>
 
@@ -125,8 +130,8 @@ sua classifica e la bacheca si aprono soltanto da collegati.</p>
     <td>Quando qualcuno ti sfida da uno dei tuoi accampamenti mentre non sei lì</td>
   </tr>
   <tr>
-    <td><strong>Le sfide a distanza mandate</strong><br>il nickname di chi sfidi, il codice dell'accampamento, l'ora, la risposta</td>
-    <td>Tenere il conteggio delle tue sfide in attesa (al più tre) e sapere la risposta. Stanno nella tua posta, che leggi solo tu; chi hai sfidato ci scrive soltanto la risposta</td>
+    <td><strong>Le sfide a distanza mandate</strong><br>il nickname e l'avatar di chi sfidi, il codice dell'accampamento, l'ora, la risposta</td>
+    <td>Tenere il conteggio delle tue sfide in attesa (al più tre), mostrarle nell'elenco «Mandate», dove le puoi annullare, e sapere la risposta. Stanno nella tua posta, che leggi solo tu; chi hai sfidato ci scrive soltanto la risposta</td>
     <td>Quando sfidi qualcuno che non è lì</td>
   </tr>
   <tr>
@@ -156,12 +161,12 @@ sua classifica e la bacheca si aprono soltanto da collegati.</p>
   </tr>
   <tr>
     <td><strong>Il token delle notifiche</strong><br>la stringa con cui Google porta una notifica a questo telefono, e la lingua del gioco</td>
-    <td>Avvisarti con una notifica, anche con l'app chiusa, quando qualcuno ti manda una sfida a distanza. <strong>Lo leggi solo tu</strong>, e lo legge la funzione del server che manda la notifica. Non è un identificativo pubblicitario e non serve a nient'altro. Si cancella col «Log-out», con «Cancella dati utente», e da solo quando Google dice che non vale più</td>
+    <td>Avvisarti con una notifica, anche con l'app chiusa, quando qualcuno ti manda una sfida a distanza. <strong>Lo leggi solo tu</strong>, e lo leggono le due funzioni del server che mandano la notifica e la tolgono quando la sfida non è più aperta. Non è un identificativo pubblicitario e non serve a nient'altro. Si cancella col «Log-out», con «Cancella dati utente», e da solo quando Google dice che non vale più</td>
     <td><strong>Solo se permetti le notifiche</strong>: il gioco lo chiede la prima volta che apri Gioca › PvP, e senza permesso il token non nasce. Si riscrive a ogni avvio dell'app</td>
   </tr>
   <tr>
     <td><strong>Dentro la notifica</strong><br>il nickname di chi ti sfida</td>
-    <td>Dirti chi ti ha sfidato: <em>«BRUNO ti ha sfidato: hai 15 minuti per accettare.»</em>. La funzione lo prende dalla sfida nella tua posta, e Google porta la notifica al tuo telefono. Sul server non si scrive niente di nuovo</td>
+    <td>Dirti chi ti ha sfidato: <em>«BRUNO ti ha sfidato: hai 15 minuti per accettare.»</em>. La funzione lo prende dalla sfida nella tua posta, e Google porta la notifica al tuo telefono. Sul server non si scrive niente di nuovo. La notifica resta finché la sfida è aperta, e la tolgono il gioco o la funzione quando è accettata, rifiutata, annullata o scaduta</td>
     <td>Quando arriva una sfida a distanza e l'app non è aperta davanti a te</td>
   </tr>
 </table>
@@ -180,6 +185,43 @@ perché deve esserlo. La copia di studio è <strong>materiale</strong>: ce n'è
 una per partita, non dimostra niente e non la vede nessun altro giocatore.
 Stanno in due cartelle diverse, così buttare il materiale non vuol dire buttare
 anche le prove.</p>
+
+<h2>Le statistiche anonime (Google Analytics), solo col tuo sì</h2>
+<p>Al primo avvio il gioco chiede: <em>«Ci aiuti a migliorare TinTitans? Con il tuo
+consenso il gioco manda a Google Analytics dati anonimi su come giochi: quali missioni
+finisci, quanto durano le partite, quante volte torni. Niente pubblicità, niente dati
+personali.»</em>, con <strong>No, grazie</strong> e <strong>Sì, va bene</strong>.
+<strong>Col no, o finché non rispondi, non parte niente</strong>: la raccolta è spenta
+dentro l'app, e si accende solo col sì. Con o senza account è uguale.</p>
+<p><strong>Che cosa parte, col sì:</strong> un <strong>identificativo casuale
+dell'istanza dell'app</strong>, che Google Analytics crea sul telefono (non è
+l'identificativo dell'account, né il token delle notifiche, né un identificativo
+pubblicitario); <strong>pochi eventi di gioco</strong>: missione iniziata e finita
+(numero, esito, durata), sopravvivenza finita, duello finito (il tipo di duello, l'esito,
+la durata), primo duello e primo accampamento, inviti condivisi, aperti e accettati,
+pubblicità guardata, vita comprata coi crediti; quel che Analytics misura da sé
+(<strong>prima apertura, sessioni, tempo d'uso</strong>); i <strong>dati del
+dispositivo</strong> (modello, versione di Android e del gioco, lingua, grandezza dello
+schermo); il <strong>paese e la regione approssimativi</strong>, che Google ricava
+dall'indirizzo IP mascherato senza conservarlo.</p>
+<p><strong>Che cosa non parte:</strong> il nickname, l'email, l'identificativo
+dell'account, le partite, la posizione precisa e l'identificativo pubblicitario. Il
+gioco non collega mai le statistiche al tuo account, e noi non sappiamo di chi sono.
+Detto con precisione: sono legate a quell'identificativo casuale, quindi per la legge
+sono dati <strong>pseudonimi</strong>.</p>
+<p><strong>Come cambi idea:</strong> <strong>Opzioni › Statistiche anonime</strong>,
+quando vuoi, con o senza account. Col no la raccolta si spegne, e quel che è raccolto e
+non ancora partito si butta, con l'identificativo dell'istanza. Quel che è già arrivato
+a Google non è legato a te, quindi non lo possiamo ritrovare per cancellarlo: si cancella
+da solo alla scadenza qui sotto. La tua scelta resta solo sul telefono.</p>
+<p><strong>Chi le tratta, dove e quanto:</strong> Google, con Google Analytics for
+Firebase, come <strong>responsabile del trattamento</strong>, per noi e non per sé (la
+condivisione dei dati con Google è spenta), sui server di Google <strong>anche fuori
+dall'Unione Europea</strong>, negli Stati Uniti, con le garanzie dell'EU-US Data
+Privacy Framework e delle clausole contrattuali tipo. Gli eventi restano <strong>14
+mesi</strong>, poi si cancellano; restano solo i totali, che non dicono niente di
+nessuno. La base giuridica è <strong>il tuo consenso</strong> (articolo 6.1.a del GDPR),
+che ritiri quando vuoi senza perdere niente del gioco.</p>
 
 <h2>Che cosa vedono gli altri giocatori</h2>
 <p><strong>Pubblici:</strong> nickname, skin, risultato della corsa, replay della
@@ -239,8 +281,8 @@ legge chi ha il codice della stanza. È una stringa casuale, senza nome né emai
 <h2>Che cosa <em>non</em> si raccoglie</h2>
 <ul>
   <li><strong>Nessuna pubblicità</strong> e nessuna rete pubblicitaria</li>
-  <li><strong>Nessuno strumento di analisi</strong> del comportamento — niente Analytics, niente Crashlytics</li>
-  <li><strong>Nessun identificativo pubblicitario</strong> del dispositivo. L'unico identificativo del telefono è il token delle notifiche, solo se le permetti, e serve solo a portarti le notifiche delle sfide</li>
+  <li><strong>Nessuno strumento di analisi senza il tuo sì</strong>: le statistiche anonime partono solo col consenso (qui sopra), e niente Crashlytics</li>
+  <li><strong>Nessun identificativo pubblicitario</strong> del dispositivo: il gioco non ha il permesso di leggerlo. Gli identificativi del telefono sono il token delle notifiche, solo se le permetti, e quello casuale delle statistiche anonime, solo col tuo sì</li>
   <li><strong>Nessun dato di posizione</strong> — nemmeno negli accampamenti, dove la piazzola è solo un numero — nessuna rubrica, nessuna foto, nessun microfono</li>
   <li><strong>Nessun dato venduto o ceduto</strong> a terzi, per nessuno scopo, e nessun uso per profilare qualcuno</li>
 </ul>
@@ -262,7 +304,8 @@ e il token delle notifiche in Realtime Database nella regione
 <code>europe-west1</code> (Belgio). Nella stessa regione gira la <strong>funzione del
 server</strong> (Cloud Functions for Firebase) che manda le notifiche delle sfide; le
 porta al telefono <strong>Firebase Cloud Messaging</strong>, un servizio di Google che lo
-fa per noi e non usa le notifiche per sé.</p>
+fa per noi e non usa le notifiche per sé. Le statistiche anonime fanno eccezione: Google
+Analytics le tratta anche fuori dall'Unione Europea (vedi «Le statistiche anonime»).</p>
 <p>L'autenticazione è gestita da <strong>Firebase Authentication</strong>. Se usi
 «Entra con Google», l'accesso avviene tramite Google, secondo la
 <a href="https://policies.google.com/privacy">informativa privacy di Google</a>.</p>
@@ -271,6 +314,8 @@ fa per noi e non usa le notifiche per sé.</p>
 <p>Il trattamento si fonda sull'<strong>esecuzione del servizio che hai
 richiesto</strong> (articolo 6.1.b del GDPR): senza questi dati una classifica
 non può esistere.</p>
+<p><strong>Le statistiche anonime si fondano sul tuo consenso</strong> (articolo 6.1.a
+del GDPR), che dai col sì e ritiri da Opzioni › Statistiche anonime; restano 14 mesi.</p>
 <p><strong>Le copie delle partite raccolte per studio hanno un'altra base</strong>:
 non servono a darti un servizio, servono a noi per migliorare il gioco. La base è
 quindi il <strong>legittimo interesse</strong> (articolo 6.1.f del GDPR), e
@@ -364,13 +409,18 @@ stanza, col nickname.</p>
   nella loro posta: il tuo telefono non le può cancellare, scadono in quindici
   minuti, e il telefono di chi le ha mandate le toglie appena le vede.</li>
   <li><strong>Le notifiche già arrivate</strong> sul telefono di chi avevi sfidato, col
-  tuo nickname: stanno sul suo telefono, finché non le tocca o le toglie.</li>
+  tuo nickname: quando le tue sfide si cancellano il server gli manda il messaggio che le
+  toglie, ma se il suo telefono lo riceve in ritardo restano al più fino alla scadenza
+  della sfida, quindici minuti.</li>
+  <li><strong>Le statistiche anonime già mandate</strong>, se avevi detto di sì: non sono
+  legate al tuo account, e si cancellano da sole dopo 14 mesi.</li>
   <li><strong>La stanza di un codice di «Sfida un amico» più vecchio dell'ultimo</strong>,
   col tuo nickname, se l'app si era chiusa mentre aspettavi: resta finché lo stesso
   codice non viene ripreso.</li>
 </ul>
 <p>Se vuoi che spariscano anche queste righe, scrivi allo stesso indirizzo e si
-tolgono a mano.</p>
+tolgono a mano. Le statistiche anonime no: non sono legate a te, e nessuno le può
+ritrovare.</p>
 <p>La disinstallazione del gioco rimuove tutti i dati salvati sul telefono, ma
 <strong>non</strong> quelli già inviati online: per quelli serve «Cancella dati
 utente» o la richiesta qui sopra.</p>
@@ -413,8 +463,8 @@ nella pagina <strong>Il tuo account</strong>.</p>
   sbloccati, primati, corse a metà — e <strong>sul server non cambia
   niente</strong>: nickname, trofei e corse in classifica restano, e rientrando
   li ritrovi tutti. Il log-out toglie però la tua presenza dai tuoi accampamenti,
-  ritira le sfide che avevi mandato, e cancella il token delle notifiche: dopo, a quel
-  telefono non arriva più nessuna notifica. <strong>Non ti toglie dagli
+  ritira le sfide che avevi mandato, cancella il token delle notifiche e toglie le notifiche
+  delle sfide ancora in barra: dopo, a quel telefono non arriva più nessuna notifica. <strong>Non ti toglie dagli
   accampamenti</strong>: la tua riga fra i membri resta, col nickname, l'avatar e il
   grado, e chi ha il codice ti vede ancora «Non in linea».</li>
   <li><strong>Cancella dati utente</strong> è il contrario, e non si torna
@@ -427,7 +477,8 @@ nella pagina <strong>Il tuo account</strong>.</p>
   sbloccati, primati delle tre modalità, corse a metà, le partite registrate,
   l'elenco degli accampamenti in cui sei entrato e le righe dei duelli non
   ancora mandate. Restano solo le impostazioni dell'apparecchio: volume, lingua,
-  modalità di mira, taratura, e la risposta alla domanda delle notifiche.</li>
+  modalità di mira, taratura, la risposta alla domanda delle notifiche e la scelta delle
+  statistiche anonime.</li>
 </ul>
 
 <h2>Minori</h2>
@@ -435,7 +486,9 @@ nella pagina <strong>Il tuo account</strong>.</p>
 consapevolmente dati di minori di 13 anni (16 dove la legge locale lo
 richiede). Chi entra lo fa con un account Google, che ha già le sue soglie di
 età. L'unico dato che un giocatore inserisce liberamente è il nickname: si
-consiglia di non usare il proprio nome e cognome. Se un account è di un minore
+consiglia di non usare il proprio nome e cognome. Le statistiche anonime partono anche
+senza account, solo col sì alla domanda del primo avvio, e non portano niente che dica chi
+sei: per questo non c'è un controllo dell'età prima della domanda. Se un account è di un minore
 sotto quella soglia, si cancella senza che serva chiederlo: basta scrivere
 all'indirizzo qui sopra.</p>
 
@@ -446,15 +499,17 @@ con una data di entrata in vigore aggiornata.</p>
 <hr>
 
 <h1 id="english">TinTitans — Privacy Policy</h1>
-<p class="data">Effective 9 December 2026</p>
+<p class="data">Effective 10 December 2026</p>
 
 <p>TinTitans is a tank game for Android. This page explains what data it
 collects, why, who sees it, where it goes, and how to have it deleted.</p>
 
-<p class="nota"><strong>In short:</strong> the game has no ads, no behavioural
-analytics, no tracking, and sells nothing to anyone. If you play
-<strong>without an account, nothing leaves your phone</strong>: the game does not
-even connect to the server. If you sign in,
+<p class="nota"><strong>In short:</strong> the game has no ads, no tracking, and
+sells nothing to anyone. If you play <strong>without an account, nothing reaches our
+servers</strong>: the game does not even connect to Firebase. The only thing that can
+leave your phone without an account is <strong>anonymous statistics</strong> for Google
+Analytics, and <strong>only if you say yes</strong> to the question at first launch: you
+can change your mind in Options › Anonymous statistics. If you sign in,
 the game also sends a copy of the matches you play, as study material to
 improve the game, and you can turn that off. Challenge notifications are optional:
 without your permission the phone stores nothing to receive them.</p>
@@ -463,11 +518,12 @@ without your permission the phone stores nothing to receive them.</p>
 <p>The data controller is <strong>Marco Cola</strong>, independent developer,
 reachable at <strong><a href="mailto:tintitans-privacy@marcocola.com">tintitans-privacy@marcocola.com</a></strong>.</p>
 
-<h2>What is collected — only if you sign in</h2>
+<h2>What is collected when you sign in</h2>
 
 <p>The campaign, the tutorial and the practice levels run entirely on your
-phone, and <strong>until you sign in with Google no data is sent</strong>. The
-items below are only sent by people who have signed in, and each one only at
+phone, and <strong>until you sign in with Google no data is sent to our
+servers</strong> (anonymous statistics, only with your yes, are separate: see
+“Anonymous statistics” below). The items below are only sent by people who have signed in, and each one only at
 the moment shown in the “When” column. Survival mode, its leaderboard and the
 notice board only open while signed in.</p>
 
@@ -539,8 +595,8 @@ notice board only open while signed in.</p>
     <td>When someone challenges you from one of your camps while you are not there</td>
   </tr>
   <tr>
-    <td><strong>Remote challenges sent</strong><br>the nickname of the person you challenge, the camp code, the time, the answer</td>
-    <td>Keeping track of your waiting challenges (three at most) and getting the answer. They sit in your mailbox, which only you read; the person you challenged only writes the answer there</td>
+    <td><strong>Remote challenges sent</strong><br>the nickname and avatar of the person you challenge, the camp code, the time, the answer</td>
+    <td>Keeping track of your waiting challenges (three at most), showing them in the “Sent” list, where you can cancel them, and getting the answer. They sit in your mailbox, which only you read; the person you challenged only writes the answer there</td>
     <td>When you challenge someone who is not there</td>
   </tr>
   <tr>
@@ -570,12 +626,12 @@ notice board only open while signed in.</p>
   </tr>
   <tr>
     <td><strong>The notification token</strong><br>the string Google uses to deliver a notification to this phone, and the game's language</td>
-    <td>Notifying you, even with the app closed, when someone sends you a remote challenge. <strong>Only you read it</strong>, and so does the server function that sends the notification. It is not an advertising identifier and serves no other purpose. It is deleted by “Log out”, by “Delete user data”, and on its own when Google says it is no longer valid</td>
+    <td>Notifying you, even with the app closed, when someone sends you a remote challenge. <strong>Only you read it</strong>, and so do the two server functions that send the notification and remove it once the challenge is no longer open. It is not an advertising identifier and serves no other purpose. It is deleted by “Log out”, by “Delete user data”, and on its own when Google says it is no longer valid</td>
     <td><strong>Only if you allow notifications</strong>: the game asks the first time you open Play › PvP, and without permission no token is created. It is rewritten each time the app starts</td>
   </tr>
   <tr>
     <td><strong>Inside the notification</strong><br>the nickname of whoever challenges you</td>
-    <td>Telling you who challenged you: <em>“BRUNO challenged you: you have 15 minutes to accept.”</em>. The function takes it from the challenge in your mailbox, and Google delivers the notification to your phone. Nothing new is written on the server</td>
+    <td>Telling you who challenged you: <em>“BRUNO challenged you: you have 15 minutes to accept.”</em>. The function takes it from the challenge in your mailbox, and Google delivers the notification to your phone. Nothing new is written on the server. The notification stays while the challenge is open, and the game or the function removes it when it is accepted, declined, cancelled or expired</td>
     <td>When a remote challenge arrives and the app is not open in front of you</td>
   </tr>
 </table>
@@ -593,6 +649,43 @@ has to be. The study copy is <strong>material</strong>: there is one per match,
 it proves nothing, and no other player sees it. They are kept in two separate
 folders, so throwing away the material never means throwing away the
 evidence.</p>
+
+<h2>Anonymous statistics (Google Analytics), only with your yes</h2>
+<p>At first launch the game asks: <em>“Will you help us improve TinTitans? With your
+consent, the game sends anonymous data to Google Analytics about how you play: which
+missions you finish, how long matches last, how often you come back. No ads, no personal
+data.”</em>, with <strong>No, thanks</strong> and <strong>Yes, sure</strong>.
+<strong>If you say no, or until you answer, nothing is sent</strong>: collection is off
+inside the app, and only your yes turns it on. It is the same with or without an
+account.</p>
+<p><strong>What is sent, with your yes:</strong> a <strong>random app-instance
+identifier</strong> created on the phone by Google Analytics (not your account
+identifier, not the notification token, not an advertising identifier); <strong>a few
+game events</strong>: mission started and finished (number, result, duration), survival
+run finished, duel finished (the kind of duel, result, duration), first duel and first
+camp, invites shared, opened and accepted, ad watched, life bought with credits; what
+Analytics measures on its own (<strong>first open, sessions, time in the app</strong>);
+<strong>device data</strong> (model, Android and game version, language, screen size);
+the <strong>approximate country and region</strong>, which Google derives from the
+masked IP address without storing it.</p>
+<p><strong>What is not sent:</strong> your nickname, email, account identifier, matches,
+precise location and advertising identifier. The game never links the statistics to
+your account, and we do not know whose they are. Strictly speaking they are tied to that
+random identifier, so under the law they are <strong>pseudonymous</strong> data.</p>
+<p><strong>How to change your mind:</strong> <strong>Options › Anonymous
+statistics</strong>, whenever you like, with or without an account. Saying no turns
+collection off and discards what was collected but not yet sent, together with the
+app-instance identifier. What has already reached Google is not linked to you, so we
+cannot find it to delete it: it is deleted on its own at the end of the retention period
+below. Your choice stays only on the phone.</p>
+<p><strong>Who processes them, where and for how long:</strong> Google, through Google
+Analytics for Firebase, as <strong>data processor</strong>, for us and not for itself
+(data sharing with Google is turned off), on Google's servers <strong>also outside the
+European Union</strong>, in the United States, with the safeguards of the EU-US Data
+Privacy Framework and the standard contractual clauses. Events are kept for
+<strong>14 months</strong> and then deleted; only totals remain, which say nothing about
+anyone. The legal basis is <strong>your consent</strong> (GDPR Article 6(1)(a)), which
+you can withdraw at any time without losing anything in the game.</p>
 
 <h2>What other players see</h2>
 <p><strong>Public:</strong> nickname, skin, run results, run replays and likes.
@@ -675,7 +768,8 @@ live on the <strong>Your account</strong> page.</p>
   anything in progress — and <strong>nothing changes on the server</strong>:
   nickname, trophies and leaderboard runs stay, and logging back in gets them
   all back. Logging out does remove your presence from your camps, withdraws the
-  challenges you had sent, and deletes the notification token: after that, no
+  challenges you had sent, deletes the notification token and removes the challenge
+  notifications still on the phone: after that, no
   notification reaches that phone. <strong>It does not take you out of your
   camps</strong>: your member row stays, with nickname, avatar and rank, and anyone
   with the code still sees you as “Offline”.</li>
@@ -688,15 +782,15 @@ live on the <strong>Your account</strong> page.</p>
   games and personal data saved on the phone as well</strong>: campaign, unlocked
   levels, best runs in all three modes, runs in progress, recorded matches, the
   list of camps you have entered and any duel rows not yet sent. Only the device
-  settings remain: volume, language, aiming mode, calibration, and your answer to the
-  notifications question.</li>
+  settings remain: volume, language, aiming mode, calibration, your answer to the
+  notifications question and your anonymous statistics choice.</li>
 </ul>
 
 <h2>What is <em>not</em> collected</h2>
 <ul>
   <li><strong>No advertising</strong> and no ad networks</li>
-  <li><strong>No behavioural analytics</strong> — no Analytics, no Crashlytics</li>
-  <li><strong>No advertising identifier</strong>. The only identifier of the phone is the notification token, only if you allow notifications, and it is only used to deliver challenge notifications</li>
+  <li><strong>No analytics without your yes</strong>: anonymous statistics are only sent with your consent (above), and no Crashlytics</li>
+  <li><strong>No advertising identifier</strong>: the game has no permission to read it. The phone's identifiers are the notification token, only if you allow notifications, and the random one of anonymous statistics, only with your yes</li>
   <li><strong>No location</strong> — not even in camps, where the pitch is just a number — <strong>no contacts, photos or microphone</strong></li>
   <li><strong>No data sold or shared</strong> with third parties, for any purpose, and no profiling of anyone</li>
 </ul>
@@ -718,7 +812,9 @@ friend” and the notification token in Realtime Database in region
 <code>europe-west1</code> (Belgium). The <strong>server function</strong> (Cloud
 Functions for Firebase) that sends challenge notifications runs in the same region;
 <strong>Firebase Cloud Messaging</strong>, a Google service, delivers them to the
-phone on our behalf and does not use them for itself.</p>
+phone on our behalf and does not use them for itself. Anonymous statistics are the
+exception: Google Analytics also processes them outside the European Union (see
+“Anonymous statistics”).</p>
 <p>Authentication is handled by <strong>Firebase Authentication</strong>. If you
 use “Sign in with Google”, sign-in happens through Google under
 <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
@@ -726,6 +822,9 @@ use “Sign in with Google”, sign-in happens through Google under
 <h2>Legal basis and retention</h2>
 <p>Processing is based on <strong>performance of the service you requested</strong>
 (GDPR Article 6(1)(b)): without this data a leaderboard cannot exist.</p>
+<p><strong>Anonymous statistics are based on your consent</strong> (GDPR Article
+6(1)(a)), which you give with your yes and withdraw in Options › Anonymous statistics;
+they are kept for 14 months.</p>
 <p><strong>The copies of matches collected for study have a different
 basis</strong>: they do not provide you with a service, they help us improve the
 game. The basis is therefore <strong>legitimate interest</strong> (GDPR Article
@@ -815,14 +914,18 @@ and your seat in its room, with your nickname, are deleted too.</p>
   their mailbox: your phone cannot delete them, they expire in fifteen
   minutes, and the sender's phone removes them as soon as it sees them.</li>
   <li><strong>Notifications already delivered</strong> to the phone of someone you had
-  challenged, with your nickname: they are on their phone until they tap or dismiss
-  them.</li>
+  challenged, with your nickname: when your challenges are deleted the server sends
+  their phone the message that removes them, but if it arrives late they stay at most
+  until the challenge expires, fifteen minutes.</li>
+  <li><strong>Anonymous statistics already sent</strong>, if you had said yes: they are
+  not linked to your account, and are deleted on their own after 14 months.</li>
   <li><strong>The room of a “Challenge a friend” code older than your last one</strong>,
   with your nickname, if the app had closed while you were waiting: it stays until the
   same code is taken again.</li>
 </ul>
 <p>If you want these rows removed too, write to the same address and they will be
-removed by hand.</p>
+removed by hand. Not anonymous statistics: they are not linked to you, and nobody can
+find them.</p>
 <p>Uninstalling the game removes everything stored on your phone, but
 <strong>not</strong> what was already sent online: for that, use «Delete user
 data» or the request above.</p>
@@ -832,7 +935,9 @@ data» or the request above.</p>
 collect data from children under 13 (16 where local law requires it). Signing in
 uses a Google account, which already has its own age limits. The only freely
 entered information is the nickname: players are advised not to use their real
-name. If an account belongs to a child below that age, it is deleted without
+name. Anonymous statistics can be sent without an account, only with a yes to the
+question at first launch, and carry nothing that says who you are: this is why there is no
+age check before the question. If an account belongs to a child below that age, it is deleted without
 anyone having to ask: just write to the address above.</p>
 
 <h2>Changes</h2>
